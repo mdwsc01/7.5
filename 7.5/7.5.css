@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.big, .small {
+    background-color: #2f3e4e; 
+    color: #ffffff;   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.big {
+    grid-row: span 2;
+}
